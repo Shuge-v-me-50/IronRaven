@@ -6,6 +6,7 @@ import hashlib
 from pathlib import Path
 import re
 import shutil
+import subprocess
 from zipfile import ZipFile, ZIP_DEFLATED
 import datetime as dt
 
@@ -17,7 +18,8 @@ ROOT_FILES = ('.editorconfig', '.gitattributes', '.gitignore', 'README.md', 'exp
 SOURCE_DIRS = ('artwork','asset','data','docs','scenes','scripts','tests','tools','preview')
 IGNORE = {'.godot','.git','.idea','.vscode','__pycache__','node_modules','venv','.venv'}
 ALLOWED = {'.gd','.uid','.tscn','.tres','.gdshader','.cfg','.import','.py','.ps1','.md','.svg','.png','.jpg',
-           '.webp','.ttf','.otf','.aseprite','.json','.wav','.ogg','.txt','.csv','.bbcode'}
+           '.webp','.ttf','.otf','.aseprite','.json','.wav','.ogg','.txt','.csv','.bbcode',
+           '.nsi','.ico','.bmp'}
 
 
 def source_files():
@@ -52,11 +54,29 @@ def pack(name, files, base, prefix):
     return dst
 
 
+def build_installer(compiler):
+    """Compile the same four Windows files into a per-user NSIS installer."""
+    makensis = shutil.which(compiler)
+    if not makensis:
+        raise RuntimeError('找不到 makensis.exe，请在 --installer 后指定 NSIS 编译器的完整路径。')
+    target = OUT / f'IronRaven-{VERSION}-Windows-x64-Setup.exe'
+    temp = target.with_suffix('.part.exe')
+    script = ROOT / 'tools/installer/IronRaven.nsi'
+    subprocess.run([makensis, '/V2', '/WX', '/INPUTCHARSET', 'UTF8',
+                    f'/DVERSION={VERSION}', f'/DOUTPUT={temp}', str(script)], check=True)
+    temp.replace(target)
+    print(target.name, target.stat().st_size, 'bytes')
+    return target
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--extract-check', action='store_true',
                         help='解包到本工程 .godot 下的全新目录，方便无缓存测试')
-    parser.add_argument('--source-only', action='store_true')
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument('--source-only', action='store_true')
+    mode.add_argument('--installer', nargs='?', const='makensis.exe', metavar='MAKENSIS',
+                      help='同时生成 Windows 安装包，可指定 makensis.exe 路径')
     args = parser.parse_args()
     OUT.mkdir(exist_ok=True)
     source = pack('Source', source_files(), ROOT, 'IronRaven')
@@ -69,8 +89,12 @@ def main():
         shutil.copyfile(ROOT / 'docs/Windows试玩说明.txt', w/'README.txt')
         bundle_files = [w / file for file in ['IronRaven.exe','Godot-LICENSE.txt','Godot-COPYRIGHT.txt','README.txt']]
         win = pack('Windows-x64',bundle_files,w,'IronRaven')
+        if args.installer:
+            files = (source, win, build_installer(args.installer))
+        else:
+            files = (source, win, w/'IronRaven.exe', ROOT/'preview/IronRaven.mp4')
         with (OUT/'SHA256SUMS.txt').open('w',encoding='utf8') as handle:
-            for file in (source,win,w/'IronRaven.exe',ROOT/'preview/IronRaven.mp4'):
+            for file in files:
                 if file.exists():
                     with file.open('rb') as f:
                         tag = hashlib.file_digest(f,'sha256').hexdigest()

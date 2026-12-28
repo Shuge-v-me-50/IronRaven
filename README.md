@@ -2,13 +2,16 @@
 
 一款中文单机战棋游戏，使用 **Godot 4.8 和 GDScript**。三份佣兵委托依次演示歼敌、占点和击败首领。配套关卡工坊可以画图、部署角色、自动推演和回溯试战。角色、职业、技能、装备与战役顺序均可在 Godot 检查器里调整。
 
+**[下载 Windows x64 安装版](https://github.com/Shuge-v-me-50/IronRaven/releases/download/v0.2.1/IronRaven-0.2.1-Windows-x64-Setup.exe)**　·　[免安装 ZIP](https://github.com/Shuge-v-me-50/IronRaven/releases/download/v0.2.1/IronRaven-0.2.1-Windows-x64.zip)　·　[版本说明与校验文件](https://github.com/Shuge-v-me-50/IronRaven/releases/tag/v0.2.1)
+
 ![战斗中预览重斩对下一次出手顺序的影响](preview/combo.png)
 
 ## 从这里开始
 
 | 想做的事 | 入口 |
 | --- | --- |
-| 直接试玩 | 在 Windows x64 试玩包内双击 `IronRaven.exe`。无需安装 Godot 或联网。 |
+| 安装游戏 | 运行 `IronRaven-0.2.1-Windows-x64-Setup.exe`，完成后从开始菜单打开「铁鸦战记」。 |
+| 免安装试玩 | 将 Windows x64 压缩包完整解压，双击 `IronRaven.exe`。两种版本均可离线运行，无需安装 Godot。 |
 | 打开源码 | 用 Godot 4.8 导入 [project.godot](project.godot)，等资源导入完成，按 **F5**。 |
 | 学会第一次连招 | 主菜单按 **E** 进入关卡工坊，点 **打开 → 练习模板 → 两步破阵**，按 **F5** 试战。 |
 | 改地图、角色或战役 | 打开 [scenes/main.tscn](scenes/main.tscn)，切到 2D，选中根节点 `IronRaven`，展开检查器的 **开发工具**。 |
