@@ -1,0 +1,44 @@
+[gd_resource type="Resource" script_class="IronRavenField" format=3]
+
+[ext_resource type="Script" path="res://scripts/maps/battlefield.gd" id="1_map"]
+[ext_resource type="Script" path="res://scripts/maps/spawn.gd" id="2_spawn"]
+
+[sub_resource type="Resource" id="ranger_0"]
+script = ExtResource("2_spawn")
+id = "ranger_0"
+unit = "ranger"
+side = 0
+pos = Vector2i(1, 2)
+level = 1
+leader = false
+
+[sub_resource type="Resource" id="captain_1"]
+script = ExtResource("2_spawn")
+id = "captain_1"
+unit = "captain"
+side = 0
+pos = Vector2i(2, 4)
+level = 1
+leader = false
+
+[sub_resource type="Resource" id="raider_2"]
+script = ExtResource("2_spawn")
+id = "raider_2"
+unit = "raider"
+side = 1
+pos = Vector2i(4, 2)
+level = 1
+leader = true
+bonus = Dictionary[String, int]({"hp":-3})
+
+[resource]
+script = ExtResource("1_map")
+id = "drill_01_mark"
+title = "两步破阵"
+intro = "两次行动内击倒斧兵。芮娜用点射留下标记，艾德里移动到金边格，接重斩。"
+biome = "river"
+objective = "leader"
+target = Vector2i(4, 2)
+limit = 2
+layout = "~~t..t~\n~.g..g~\n..ddd..\n..d..t.\nt.d.g.~\n~..t.~~"
+spawns = Array[ExtResource("2_spawn")]([SubResource("ranger_0"), SubResource("captain_1"), SubResource("raider_2")])

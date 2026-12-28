@@ -1,0 +1,13 @@
+[gd_resource type="Resource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/content/gear_data.gd" id="1_data"]
+
+[resource]
+script = ExtResource("1_data")
+id = "raven_blade"
+name = "鸦刃"
+slot = "weapon"
+atk = 3
+forge_atk = 1
+jobs = Array[String](["captain","duelist"])
+desc = "剑脊刻着铁鸦旧誓，攻击 +3。"

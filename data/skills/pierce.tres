@@ -1,0 +1,17 @@
+[gd_resource type="Resource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/content/skill_data.gd" id="1_data"]
+
+[resource]
+script = ExtResource("1_data")
+id = "pierce"
+name = "贯穿箭"
+icon = "arrow"
+desc = "消耗破甲，伤害再加 6。"
+min_range = 2
+max_range = 5
+power = 3
+cooldown = 2
+delay = 110
+consume = "break"
+combo_power = 6

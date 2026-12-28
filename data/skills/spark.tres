@@ -1,0 +1,11 @@
+[gd_resource type="Resource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/content/skill_data.gd" id="1_data"]
+
+[resource]
+script = ExtResource("1_data")
+id = "spark"
+name = "辉光"
+icon = "sun"
+desc = "用一道光束打击敌人。"
+max_range = 3

@@ -1,0 +1,16 @@
+[gd_resource type="Resource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/content/skill_data.gd" id="1_data"]
+
+[resource]
+script = ExtResource("1_data")
+id = "quake"
+name = "震地"
+icon = "bolt"
+desc = "重击目标及相邻敌军，击退 1 格。"
+power = 1
+radius = 1
+push = 1
+cooldown = 2
+delay = 115
+los = false

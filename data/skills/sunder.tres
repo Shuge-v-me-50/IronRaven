@@ -1,0 +1,14 @@
+[gd_resource type="Resource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/content/skill_data.gd" id="1_data"]
+
+[resource]
+script = ExtResource("1_data")
+id = "sunder"
+name = "碎甲"
+icon = "axe"
+desc = "重斧使目标破甲，防御降低 2。"
+power = 2
+cooldown = 2
+delay = 115
+apply = "break"

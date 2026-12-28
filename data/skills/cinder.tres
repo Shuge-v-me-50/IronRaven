@@ -1,0 +1,16 @@
+[gd_resource type="Resource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/content/skill_data.gd" id="1_data"]
+
+[resource]
+script = ExtResource("1_data")
+id = "cinder"
+name = "火雨"
+icon = "fire"
+desc = "灼烧目标及相邻敌军。"
+max_range = 4
+power = -2
+radius = 1
+apply = "burn"
+cooldown = 3
+delay = 120

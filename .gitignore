@@ -1,0 +1,10 @@
+# Godot 4+ specific ignores
+.godot/
+/android/
+
+# Local exports and recordings
+/build/*
+!/build/.gdignore
+/preview/*.mp4
+__pycache__/
+*.pyc

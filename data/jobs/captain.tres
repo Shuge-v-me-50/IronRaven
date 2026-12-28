@@ -1,0 +1,17 @@
+[gd_resource type="Resource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/content/job_data.gd" id="1_data"]
+
+[resource]
+script = ExtResource("1_data")
+id = "captain"
+name = "盾卫"
+hp = 34
+atk = 9
+def = 3
+spd = 11
+mov = 4
+gain_hp = 4
+gain_atk = 1
+skills = Array[String](["slash","bash","cleave","brace"])
+desc = "盾击破甲，重斩追击标记目标。"

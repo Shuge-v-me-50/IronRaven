@@ -1,0 +1,19 @@
+[gd_resource type="Resource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/content/skill_data.gd" id="1_data"]
+
+[resource]
+script = ExtResource("1_data")
+id = "ward"
+name = "祷盾"
+icon = "shield"
+desc = "为目标和相邻友军各加 5 点护盾。"
+kind = "guard"
+target = "ally"
+min_range = 0
+max_range = 3
+los = false
+radius = 1
+power = 5
+cooldown = 2
+delay = 110

@@ -1,0 +1,17 @@
+[gd_resource type="Resource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/content/job_data.gd" id="1_data"]
+
+[resource]
+script = ExtResource("1_data")
+id = "ranger"
+name = "猎手"
+hp = 25
+atk = 7
+def = 2
+spd = 13
+mov = 4
+gain_hp = 3
+gain_atk = 1
+skills = Array[String](["shot","sight","pierce","snare"])
+desc = "先手标记，再以贯穿箭收割破甲目标。"

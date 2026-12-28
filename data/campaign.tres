@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="IronRavenCampaign" format=3]
+
+[ext_resource type="Script" path="res://scripts/content/campaign.gd" id="1_script"]
+[ext_resource type="Script" path="res://scripts/maps/battlefield.gd" id="2_map"]
+[ext_resource type="Resource" path="res://data/maps/ford.tres" id="3_ford"]
+[ext_resource type="Resource" path="res://data/maps/watch.tres" id="4_watch"]
+[ext_resource type="Resource" path="res://data/maps/keep.tres" id="5_keep"]
+
+[resource]
+script = ExtResource("1_script")
+region = "灰河边境"
+initial_roster = Array[String](["captain", "ranger", "cleric"])
+recruits = Dictionary[String, String]({
+"duelist": "ford"
+})
+maps = Array[ExtResource("2_map")]([ExtResource("3_ford"), ExtResource("4_watch"), ExtResource("5_keep")])
+tactics = Dictionary[String, String]({
+"ford": "先用点射标记桥上的斧兵，再由盾卫接重斩。",
+"watch": "沿两座桥分头推进，抢先在金色旗点结束行动。",
+"keep": "绕开正面守军，集中连招击倒黑甲男爵。"
+})
+epilogue = "暮钟堡垒的铁鸦旗迎风升起。所有委托均可重玩。"

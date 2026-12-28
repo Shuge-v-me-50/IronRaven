@@ -1,0 +1,12 @@
+[gd_resource type="Resource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/content/unit_data.gd" id="1_data"]
+
+[resource]
+script = ExtResource("1_data")
+id = "baron"
+name = "法尔克"
+job = "baron"
+art = "baron"
+bio = "把持盐道的领主。盔甲上密密麻麻的凹痕，都是他亲自征税的见证。"
+gear = Array[String]([])

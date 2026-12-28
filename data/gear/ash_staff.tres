@@ -1,0 +1,13 @@
+[gd_resource type="Resource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/content/gear_data.gd" id="1_data"]
+
+[resource]
+script = ExtResource("1_data")
+id = "ash_staff"
+name = "白蜡木杖"
+slot = "weapon"
+atk = 1
+forge_atk = 1
+jobs = Array[String](["cleric","hexer"])
+desc = "杖头悬着一枚铃，攻击 +1。"

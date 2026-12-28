@@ -1,0 +1,14 @@
+[gd_resource type="Resource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/content/skill_data.gd" id="1_data"]
+
+[resource]
+script = ExtResource("1_data")
+id = "flare"
+name = "烙印"
+icon = "star"
+desc = "照亮目标，留下标记。"
+max_range = 4
+power = 1
+cooldown = 2
+apply = "mark"

@@ -1,0 +1,17 @@
+[gd_resource type="Resource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/content/job_data.gd" id="1_data"]
+
+[resource]
+script = ExtResource("1_data")
+id = "baron"
+name = "男爵"
+hp = 38
+atk = 10
+def = 4
+spd = 11
+mov = 4
+gain_hp = 5
+gain_atk = 1
+skills = Array[String](["crush","punish","quake"])
+desc = "铁锤破甲，重击追杀，横扫击退围攻者。"

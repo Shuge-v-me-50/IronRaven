@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/content/skill_data.gd" id="1_data"]
+
+[resource]
+script = ExtResource("1_data")
+id = "pin"
+name = "钉足箭"
+icon = "arrow"
+desc = "远射使目标迟滞。"
+min_range = 2
+max_range = 5
+power = 1
+cooldown = 2
+apply = "slow"

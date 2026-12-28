@@ -1,0 +1,17 @@
+[gd_resource type="Resource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/content/job_data.gd" id="1_data"]
+
+[resource]
+script = ExtResource("1_data")
+id = "bowman"
+name = "弓手"
+hp = 20
+atk = 7
+def = 1
+spd = 12
+mov = 3
+gain_hp = 2
+gain_atk = 1
+skills = Array[String](["shot","pin"])
+desc = "远射压制，以钉足箭拖慢追兵。"

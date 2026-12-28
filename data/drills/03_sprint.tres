@@ -1,0 +1,38 @@
+[gd_resource type="Resource" script_class="IronRavenField" format=3]
+
+[ext_resource type="Script" path="res://scripts/maps/battlefield.gd" id="1_map"]
+[ext_resource type="Script" path="res://scripts/maps/spawn.gd" id="2_spawn"]
+
+[sub_resource type="Resource" id="duelist_0"]
+script = ExtResource("2_spawn")
+id = "duelist_0"
+unit = "duelist"
+side = 0
+pos = Vector2i(1, 4)
+level = 1
+leader = false
+override_gear = true
+gear = PackedStringArray("twin_knives", "wind_charm")
+ranks = Dictionary[String, int]({"wind_charm":2})
+
+[sub_resource type="Resource" id="bowman_1"]
+script = ExtResource("2_spawn")
+id = "bowman_1"
+unit = "bowman"
+side = 1
+pos = Vector2i(6, 1)
+level = 2
+leader = false
+bonus = Dictionary[String, int]({"spd":6})
+
+[resource]
+script = ExtResource("1_map")
+id = "drill_03_sprint"
+title = "霜河夺旗"
+intro = "只有一次行动。萨恩佩戴风羽坠 +2，抢在弓手之前过桥，在旗点待机。试着把饰品降到 +0 再推演。"
+biome = "mist"
+objective = "capture"
+target = Vector2i(4, 2)
+limit = 1
+layout = "~..~rt~\nt.g~..s\n.#g~s..\n..dbdd.\n.dg~..t\n~t.~.~~"
+spawns = Array[ExtResource("2_spawn")]([SubResource("duelist_0"), SubResource("bowman_1")])

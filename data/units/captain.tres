@@ -1,0 +1,13 @@
+[gd_resource type="Resource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/content/unit_data.gd" id="1_data"]
+
+[resource]
+script = ExtResource("1_data")
+id = "captain"
+name = "艾德里"
+job = "captain"
+art = "captain"
+bio = "渡口失守那夜，他用半扇门护着伤兵过河。如今盾上还钉着那枚门闩。"
+gear = Array[String](["oak_shield"])
+hp = 2

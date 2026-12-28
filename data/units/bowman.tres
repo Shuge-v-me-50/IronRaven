@@ -1,0 +1,12 @@
+[gd_resource type="Resource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/content/unit_data.gd" id="1_data"]
+
+[resource]
+script = ExtResource("1_data")
+id = "bowman"
+name = "弓手"
+job = "bowman"
+art = "bowman"
+bio = "从领地猎户中征来的弓手，受命截断逃兵的退路。"
+gear = Array[String]([])

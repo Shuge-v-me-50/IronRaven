@@ -1,0 +1,13 @@
+[gd_resource type="Resource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/content/unit_data.gd" id="1_data"]
+
+[resource]
+script = ExtResource("1_data")
+id = "ranger"
+name = "芮娜"
+job = "ranger"
+art = "ranger"
+bio = "曾替男爵看守鹿苑。她熟悉林中的每条小径，也认得征粮队的马蹄印。"
+gear = Array[String](["yew_bow"])
+spd = 1

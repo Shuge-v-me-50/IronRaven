@@ -1,0 +1,17 @@
+[gd_resource type="Resource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/content/job_data.gd" id="1_data"]
+
+[resource]
+script = ExtResource("1_data")
+id = "duelist"
+name = "双剑客"
+hp = 28
+atk = 8
+def = 2
+spd = 15
+mov = 5
+gain_hp = 3
+gain_atk = 1
+skills = Array[String](["cut","pursue","rend","flurry"])
+desc = "快刀抢先手，追击标记或破甲目标。"

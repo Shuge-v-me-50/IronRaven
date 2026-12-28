@@ -1,0 +1,13 @@
+[gd_resource type="Resource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/content/unit_data.gd" id="1_data"]
+
+[resource]
+script = ExtResource("1_data")
+id = "cleric"
+name = "伊芙"
+job = "cleric"
+art = "cleric"
+bio = "修院的钟被熔成了箭镞。她带着最后一只手铃，循着伤兵的呼喊赶路。"
+gear = Array[String](["ash_staff"])
+hp = 2

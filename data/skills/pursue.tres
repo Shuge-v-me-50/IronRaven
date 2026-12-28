@@ -1,0 +1,16 @@
+[gd_resource type="Resource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/content/skill_data.gd" id="1_data"]
+
+[resource]
+script = ExtResource("1_data")
+id = "pursue"
+name = "追斩"
+icon = "dagger"
+desc = "消耗标记，伤害再加 5，推迟 25 刻。"
+max_range = 2
+power = 2
+cooldown = 1
+consume = "mark"
+combo_power = 5
+combo_delay = 25

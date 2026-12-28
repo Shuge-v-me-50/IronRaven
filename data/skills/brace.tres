@@ -1,0 +1,19 @@
+[gd_resource type="Resource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/content/skill_data.gd" id="1_data"]
+
+[resource]
+script = ExtResource("1_data")
+id = "brace"
+name = "架盾"
+icon = "shield"
+desc = "自身获得 7 点护盾和守备。"
+kind = "guard"
+target = "self"
+min_range = 0
+max_range = 0
+los = false
+power = 7
+apply = "guard"
+cooldown = 2
+delay = 80

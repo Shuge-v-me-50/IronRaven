@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/content/skill_data.gd" id="1_data"]
+
+[resource]
+script = ExtResource("1_data")
+id = "sight"
+name = "点射"
+icon = "mark"
+desc = "快速射击，给目标留下标记。"
+max_range = 5
+power = -2
+delay = 75
+cooldown = 1
+apply = "mark"

@@ -1,0 +1,13 @@
+[gd_resource type="Resource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/content/gear_data.gd" id="1_data"]
+
+[resource]
+script = ExtResource("1_data")
+id = "twin_knives"
+name = "双弯刀"
+slot = "weapon"
+atk = 1
+forge_atk = 1
+jobs = Array[String](["captain","duelist"])
+desc = "两柄短弧盐商刀，攻击 +1。"

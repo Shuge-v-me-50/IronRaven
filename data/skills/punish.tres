@@ -1,0 +1,16 @@
+[gd_resource type="Resource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/content/skill_data.gd" id="1_data"]
+
+[resource]
+script = ExtResource("1_data")
+id = "punish"
+name = "断罪"
+icon = "skull"
+desc = "消耗破甲，伤害再加 4，推迟 20 刻。"
+power = 3
+consume = "break"
+combo_power = 4
+combo_delay = 20
+cooldown = 2
+delay = 120

@@ -1,0 +1,16 @@
+[gd_resource type="Resource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/content/skill_data.gd" id="1_data"]
+
+[resource]
+script = ExtResource("1_data")
+id = "cleave"
+name = "重斩"
+icon = "sword"
+desc = "消耗标记，伤害再加 6，推迟 30 刻。"
+power = 3
+cooldown = 2
+delay = 115
+consume = "mark"
+combo_power = 6
+combo_delay = 30

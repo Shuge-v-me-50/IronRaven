@@ -1,0 +1,71 @@
+[gd_resource type="Resource" format=3]
+
+[ext_resource type="Script" path="res://scripts/maps/battlefield.gd" id="1_map"]
+[ext_resource type="Script" path="res://scripts/maps/spawn.gd" id="2_spawn"]
+
+[sub_resource type="Resource" id="captain_0"]
+script = ExtResource("2_spawn")
+id = "captain_0"
+unit = "captain"
+side = 0
+pos = Vector2i(3, 6)
+level = 1
+leader = false
+
+[sub_resource type="Resource" id="ranger_1"]
+script = ExtResource("2_spawn")
+id = "ranger_1"
+unit = "ranger"
+side = 0
+pos = Vector2i(1, 5)
+level = 1
+leader = false
+
+[sub_resource type="Resource" id="cleric_2"]
+script = ExtResource("2_spawn")
+id = "cleric_2"
+unit = "cleric"
+side = 0
+pos = Vector2i(1, 7)
+level = 1
+leader = false
+
+[sub_resource type="Resource" id="raider_3"]
+script = ExtResource("2_spawn")
+id = "raider_3"
+unit = "raider"
+side = 1
+pos = Vector2i(5, 4)
+level = 1
+leader = false
+
+[sub_resource type="Resource" id="bowman_4"]
+script = ExtResource("2_spawn")
+id = "bowman_4"
+unit = "bowman"
+side = 1
+pos = Vector2i(7, 1)
+level = 1
+leader = false
+
+[sub_resource type="Resource" id="raider_5"]
+script = ExtResource("2_spawn")
+id = "raider_5"
+unit = "raider"
+side = 1
+pos = Vector2i(7, 5)
+level = 1
+leader = false
+
+[resource]
+script = ExtResource("1_map")
+id = "ford"
+title = "白桦渡口"
+intro = "山雨冲垮了下游的浮桥。斧兵堵在白桦渡口，夺回商道，接应失散的萨恩。"
+biome = "river"
+objective = "eliminate"
+target = Vector2i(5, 4)
+limit = 0
+reward = "wind_charm"
+layout = "~~t..d...~\n~.g..d.s.t\nt..#..dd..\n...g.dd.g~\n~~b~~b~~b~\n.dd..d..d.\nd.dddd.s..\nt.g..g..#~\n~....t..~~"
+spawns = Array[ExtResource("2_spawn")]([SubResource("captain_0"), SubResource("ranger_1"), SubResource("cleric_2"), SubResource("raider_3"), SubResource("bowman_4"), SubResource("raider_5")])

@@ -1,0 +1,17 @@
+[gd_resource type="Resource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/content/job_data.gd" id="1_data"]
+
+[resource]
+script = ExtResource("1_data")
+id = "raider"
+name = "斧兵"
+hp = 23
+atk = 8
+def = 2
+spd = 9
+mov = 4
+gain_hp = 3
+gain_atk = 1
+skills = Array[String](["chop","sunder"])
+desc = "近身破甲，掩护同伙强攻。"
